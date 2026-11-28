@@ -1,0 +1,6 @@
+Segment,Customers,Revenue,Share_%,Churn_Rate_%,Action
+Hibernating,1310,366216.66,4.3,65.3,"Low-cost reactivation email, stop if no response"
+At Risk,766,451326.64,5.3,54.9,"Win-back offer, personal follow-up for high spenders"
+Potential Loyalist,671,682285.31,7.9,42.6,Push a repeat purchase within 30 days
+Loyal,660,1043384.98,12.2,29.8,Upsell and bundle offers to move them to Champions
+Champions,929,6042820.71,70.4,11.5,"Reward with early access and perks, win back churned ones first"
